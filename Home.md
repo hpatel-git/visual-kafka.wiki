@@ -5,3 +5,6 @@ This is an open source thin client to consume and publish Kafka messages.It's bu
 * Add New Topic   
 * Publish message to kafka partition
 * Consume messages from kafka topic
+
+### Table of Contents
+* [First Time Screen ](https://github.com/hpatel-git/visual-kafka/wiki/1.First-time-screen)
