@@ -8,3 +8,6 @@ This is an open source thin client to consume and publish Kafka messages.It's bu
 
 ### Table of Contents
 * [First Time Screen ](https://github.com/hpatel-git/visual-kafka/wiki/1.First-time-screen)
+* [Add Connection](https://github.com/hpatel-git/visual-kafka/wiki/2.Add-Connection)
+* [List of Connections](https://github.com/hpatel-git/visual-kafka/wiki/3.-List-of-Connections-screen)
+* [Home Screen](https://github.com/hpatel-git/visual-kafka/wiki/4.-Home-Screen)
