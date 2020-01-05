@@ -11,3 +11,9 @@ This is an open source thin client to consume and publish Kafka messages.It's bu
 * [Add Connection](https://github.com/hpatel-git/visual-kafka/wiki/2.Add-Connection)
 * [List of Connections](https://github.com/hpatel-git/visual-kafka/wiki/3.-List-of-Connections-screen)
 * [Home Screen](https://github.com/hpatel-git/visual-kafka/wiki/4.-Home-Screen)
+* [Add Topic](https://github.com/hpatel-git/visual-kafka/wiki/5.-Add-Topic)
+* [Publisher](https://github.com/hpatel-git/visual-kafka/wiki/6.-Publisher)
+* [Publish Success](https://github.com/hpatel-git/visual-kafka/wiki/7.-Publish-Success)
+* [Consumer](https://github.com/hpatel-git/visual-kafka/wiki/8.-Consumer)
+
+
